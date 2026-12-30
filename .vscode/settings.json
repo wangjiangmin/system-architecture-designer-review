@@ -1,0 +1,8 @@
+{
+  "chat.tools.terminal.enableAutoApprove": true,
+  "chat.tools.terminal.autoApprove": {
+    // 匹配 python scripts/tutor.py + 任意参数
+    "/^python\\s+scripts\\/tutor\\.py(\\s+.+)?$/" : true,
+    "/^python3\\s+scripts\\/tutor\\.py(\\s+.+)?$/" : true
+  }
+}

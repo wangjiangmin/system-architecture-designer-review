@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-18",
+  "policy": "只允许收录经搜索命中或人工打开验证的地址；how 字段记录验证方式，未逐页打开的一律写 web_search 命中。教案生成器不得编造 URL。",
+  "resources": [
+    {
+      "topics": [
+        "K12.PATTERNS_SOA_MICROSERVICES"
+      ],
+      "kind": "video",
+      "title": "java进阶教程之 webservice 深入浅出（黑马程序员）",
+      "url": "https://www.bilibili.com/video/BV15t411S7V1?p=3",
+      "source": "bilibili",
+      "covers": "webservice 术语：开发规范、SOAP、UDDI、WSDL 的作用与边界",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 40,
+      "keywords": [
+        "webservice 术语",
+        "SOAP 协议",
+        "UDDI 注册中心",
+        "WSDL 三要素"
+      ]
+    },
+    {
+      "topics": [
+        "K12.PATTERNS_SOA_MICROSERVICES"
+      ],
+      "kind": "doc",
+      "title": "WSDL / UDDI 概念（菜鸟教程）",
+      "url": "https://www.runoob.com/wsdl/wsdl-uddi.html",
+      "source": "runoob",
+      "covers": "UDDI 目录服务与 WSDL 描述的分工：做什么/怎么用/在哪里",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 10,
+      "keywords": [
+        "WSDL 作用",
+        "UDDI 目录",
+        "服务发现 WSDL UDDI 区别"
+      ]
+    },
+    {
+      "topics": [
+        "K04.ARCH_STYLES_ABSD"
+      ],
+      "kind": "video",
+      "title": "软件体系结构（北京交通大学 · 中国大学 MOOC）",
+      "url": "https://www.icourse163.org/learn/SDU-1207223804",
+      "source": "icourse163",
+      "covers": "体系结构风格：分层、管道-过滤器、事件驱动、仓库；面向对象设计原则",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 45,
+      "keywords": [
+        "软件体系结构风格",
+        "管道-过滤器",
+        "事件驱动架构",
+        "体系结构风格对比"
+      ]
+    },
+    {
+      "topics": [
+        "K04.ARCH_STYLES_ABSD"
+      ],
+      "kind": "doc",
+      "title": "5 大软件架构风格详解",
+      "url": "https://zhuanlan.zhihu.com/p/692764692",
+      "source": "zhihu",
+      "covers": "管道-过滤器：构件=过滤器、连接件=管道；各风格优缺点对照",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 15,
+      "keywords": [
+        "五大架构风格",
+        "管道过滤器 构件 连接件",
+        "仓库风格 何时用"
+      ]
+    },
+    {
+      "topics": [
+        "K09.QUALITY_SCENARIOS",
+        "K19.ATAM_TACTICS",
+        "C01.CASE_ATAM",
+        "P06.ESSAY_ATAM"
+      ],
+      "kind": "doc",
+      "title": "软考系统架构设计师：软件架构评估与软件质量属性",
+      "url": "https://developer.cloud.tencent.com/article/2260280",
+      "source": "tencent-cloud",
+      "covers": "六元组、质量属性战术、敏感点/权衡点/风险点、场景法评估",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 20,
+      "keywords": [
+        "质量属性六元组",
+        "质量属性战术",
+        "敏感点 权衡点 风险点",
+        "ATAM 效用树"
+      ]
+    },
+    {
+      "topics": [
+        "K04.ARCH_STYLES_ABSD",
+        "K12.PATTERNS_SOA_MICROSERVICES",
+        "K09.QUALITY_SCENARIOS",
+        "C04.CASE_MICROSERVICE",
+        "P04.ESSAY_MICROSERVICE"
+      ],
+      "kind": "video",
+      "title": "系统架构设计师（软考高级）系统课",
+      "url": "https://www.bilibili.com/video/BV1a9tZzzE3n/",
+      "source": "bilibili",
+      "covers": "综合知识主线：风格、SOA/微服务、质量属性与架构评估",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 60,
+      "keywords": [
+        "架构风格选型",
+        "微服务拆分",
+        "服务注册发现",
+        "质量属性场景"
+      ]
+    },
+    {
+      "topics": [
+        "C04.CASE_MICROSERVICE"
+      ],
+      "kind": "doc",
+      "title": "微服务架构从入门到软考：服务拆分、通信、治理、数据管理全解析",
+      "url": "https://blog.csdn.net/qq_32846595/article/details/161507239",
+      "source": "csdn",
+      "covers": "微服务服务拆分原则、通信方式、治理与数据管理，附落地案例与软考论文素材",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 20,
+      "keywords": [
+        "微服务拆分",
+        "服务治理",
+        "微服务通信",
+        "数据管理"
+      ]
+    },
+    {
+      "topics": [
+        "P01.ESSAY_ARCHITECTURE"
+      ],
+      "kind": "video",
+      "title": "【软考高级】软件方向论文写作技巧及自评介绍视频！系统架构设计师！",
+      "url": "https://www.bilibili.com/video/BV1PARmYUEcJ/",
+      "source": "bilibili",
+      "covers": "系统架构设计师论文写作结构、写作技巧与自评方法（软件方向）",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 30,
+      "keywords": [
+        "论文写作技巧",
+        "论文自评",
+        "系统架构设计师论文",
+        "软件架构设计论文"
+      ]
+    },
+    {
+      "topics": [
+        "P01.ESSAY_ARCHITECTURE"
+      ],
+      "kind": "doc",
+      "title": "软考高级-系统架构设计师论文范文参考（一）",
+      "url": "https://blog.csdn.net/weixin_51169222/article/details/147319265",
+      "source": "csdn",
+      "covers": "论文范文《论软件系统架构风格》，含摘要、正文结构与架构风格选型论述",
+      "how": "web_search 命中（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 15,
+      "keywords": [
+        "软件架构设计论文",
+        "论软件系统架构风格",
+        "论文范文",
+        "架构风格选型"
+      ]
+    },
+    {
+      "topics": [
+        "P04.ESSAY_MICROSERVICE"
+      ],
+      "kind": "doc",
+      "title": "软考高级“系统架构设计师”论文——论微服务架构及其应用",
+      "url": "https://www.cnblogs.com/garvenc/p/19080673/ruankao_system_architect_essay",
+      "source": "cnblogs",
+      "covers": "微服务论文完整范文：单体迁移微服务、服务拆分、REST 通信、注册发现、负载均衡与容错",
+      "how": "web_search 命中并打开验证（2026-12-18）",
+      "last_verified": "2026-12-18",
+      "reading_minutes": 15,
+      "keywords": [
+        "微服务架构论文",
+        "单体迁移微服务",
+        "服务注册发现",
+        "微服务容错"
+      ]
+    },
+    {
+      "topics": [
+        "K17.IP_COPYRIGHT"
+      ],
+      "kind": "video",
+      "title": "【软考合集】2024-2025年计算机软考高级系统架构设计师备考考点精讲视频",
+      "url": "https://www.bilibili.com/video/BV1f5w4eNEL8/",
+      "source": "bilibili",
+      "covers": "系统架构设计师考点精讲，第 17 节「补充：知识产权和标准化」",
+      "how": "web_search 命中（2026-12-19）",
+      "last_verified": "2026-12-19",
+      "reading_minutes": 30,
+      "keywords": [
+        "知识产权",
+        "著作权",
+        "标准化",
+        "保护期限"
+      ]
+    },
+    {
+      "topics": [
+        "K17.IP_COPYRIGHT"
+      ],
+      "kind": "doc",
+      "title": "软考分享（8）- 知识产权和标准化",
+      "url": "https://blog.csdn.net/wu2374633583/article/details/148946535",
+      "source": "csdn",
+      "covers": "软件著作权客体与保护期限、职务/委托作品归属、专利与商标规则、标准化考点",
+      "how": "web_search 命中并打开验证（2026-12-19）",
+      "last_verified": "2026-12-19",
+      "reading_minutes": 15,
+      "keywords": [
+        "软件著作权",
+        "保护期限",
+        "职务作品",
+        "商标与专利"
+      ]
+    },
+    {
+      "topics": [
+        "K08.SOFTWARE_PROCESS_MODELS"
+      ],
+      "kind": "video",
+      "title": "【全网最全】26下半年软考高级系统架构设计师（架构）零基础一次上岸跟学视频合集",
+      "url": "https://www.bilibili.com/video/BV1qeEv6rEcZ/",
+      "source": "bilibili",
+      "covers": "软件工程章节：软件过程模型（瀑布/原型/V模型/迭代增量/螺旋/构件组装/RAD）、统一过程（RUP）、敏捷方法",
+      "how": "web_search 命中并打开验证（2026-12-25）",
+      "last_verified": "2026-12-25",
+      "reading_minutes": 40,
+      "keywords": [
+        "软件过程模型",
+        "敏捷与 RUP",
+        "瀑布模型",
+        "统一过程"
+      ]
+    },
+    {
+      "topics": [
+        "K08.SOFTWARE_PROCESS_MODELS"
+      ],
+      "kind": "doc",
+      "title": "【愚公系列】软考高级-架构设计师 072-软件过程模型（2）",
+      "url": "https://cloud.tencent.com/developer/article/2439558",
+      "source": "tencent-cloud",
+      "covers": "敏捷模型（XP/水晶/Scrum/FDD）与统一过程模型 RUP：核心思想、9 个核心工作流、4 个阶段、用例驱动/以体系结构为中心/迭代增量、4+1 视图",
+      "how": "web_search 命中并打开验证（2026-12-25）",
+      "last_verified": "2026-12-25",
+      "reading_minutes": 15,
+      "keywords": [
+        "软件过程模型",
+        "敏捷与 RUP",
+        "Scrum",
+        "4+1 视图"
+      ]
+    }
+  ]
+}
